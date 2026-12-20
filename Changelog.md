@@ -1,41 +1,45 @@
-# Glowing Eyeblossom changelog
+---
+source: 98239afaac210744f8e77fb34854ce50483c0cf3
+---
+
+# Список изменений
 
 [Glowing Eyeblossom](Home)
 
 ## [1.4.2] - 2026-12-11
 
-### Added
+### Добавлено
 
-- Minecraft 26.3 and 26.4 support.
+- Поддержка Minecraft 26.3 и 26.4.
 
-### Fixed
+### Исправлено
 
-- Brightness values outside 0 - 15 are corrected when the config loads.
+- Значения яркости вне диапазона 0 - 15 исправляются при загрузке конфигурации.
 
 ## [1.4.1] - 2026-08-16
 
-### Added
+### Добавлено
 
-- NeoForge 1.21.4 - 1.21.11 and 26.1 support.
+- Поддержка NeoForge 1.21.4 - 1.21.11 и 26.1.
 
 ## [1.4.0] - 2026-07-04
 
-### Added
+### Добавлено
 
-- NeoForge support for Minecraft 26.2.
+- Поддержка NeoForge для Minecraft 26.2.
 
 ## [1.3.0] - 2024-12-29
 
-### Added
+### Добавлено
 
-- Minecraft 26.1 (2026-04-19) and 26.2 (2026-06-19) support.
+- Поддержка Minecraft 26.1 (2026-04-19) и 26.2 (2026-06-19).
 
-### Fixed
+### Исправлено
 
-- With Glowing Torchflower installed, the mod could load the wrong default config.
+- Если установлен Glowing Torchflower, мод мог загрузить неверную конфигурацию по умолчанию.
 
 ## [1.2.0] - 2024-11-29
 
-### Added
+### Добавлено
 
-- First release for Fabric 1.21.4, with configurable brightness. The GitHub release of this version is named 1.0.0.
+- Первый выпуск для Fabric 1.21.4 с настраиваемой яркостью. Релиз этой версии на GitHub называется 1.0.0.

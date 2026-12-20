@@ -1,51 +1,49 @@
+---
+source: 47fe320a3066f69164eace366bdf7a403701900c
+---
+
 # Glowing Eyeblossom
 
-<!-- site-link -->
-This wiki is also on the [wiki site](https://nikitacartes.github.io/NikitaCartesWiki/Glowing-Eyeblossom/) with a Russian translation.
-<!-- /site-link -->
+Заставляет светящийся глазник светиться. Яркость каждого состояния настраивается.
 
-Makes the Eyeblossom emit light. The brightness of each state is configurable.
+Лучше работает, когда установлен и на сервере, и на клиенте.
 
-Works better when installed on both the server and the client.
+## Уровни света по умолчанию
 
-## Default light levels
+| Состояние                                  | Уровень света |
+|--------------------------------------------|---------------|
+| Открытый глазник                           | 4             |
+| Открытый глазник в цветочном горшке        | 13            |
+| Закрытый глазник                           | 1             |
+| Закрытый глазник в цветочном горшке        | 3             |
 
-| State                             | Light level |
-|-----------------------------------|-------------|
-| Open eyeblossom                   | 4           |
-| Open eyeblossom in a flower pot   | 13          |
-| Closed eyeblossom                 | 1           |
-| Closed eyeblossom in a flower pot | 3           |
+## Настройки
 
-## Settings
+Файл конфигурации создаётся при первом запуске по пути
+`<папка игры>/config/GlowingEyeblossom/main.conf`.
 
-The config file is created on first launch at
-`<game directory>/config/GlowingEyeblossom/main.conf`.
+| Параметр                                 | По умолчанию | Описание                                      |
+|------------------------------------------|--------------|-----------------------------------------------|
+| `open-eyeblossom-brightness`             | 4            | Открытый глазник                              |
+| `closed-eyeblossom-brightness`           | 1            | Закрытый глазник                              |
+| `open-eyeblossom-flowerpot-brightness`   | 13           | Открытый глазник в цветочном горшке           |
+| `closed-eyeblossom-flowerpot-brightness` | 3            | Закрытый глазник в цветочном горшке           |
+| `config-version`                         | 1            | Используется для миграции конфигурации. Не менять. |
 
-| Option                                     | Default | Description                             |
-|--------------------------------------------|---------|-----------------------------------------|
-| `open-eyeblossom-brightness`               | 4       | Open eyeblossom                         |
-| `closed-eyeblossom-brightness`             | 1       | Closed eyeblossom                       |
-| `open-eyeblossom-flowerpot-brightness`     | 13      | Open eyeblossom in a flower pot         |
-| `closed-eyeblossom-flowerpot-brightness`   | 3       | Closed eyeblossom in a flower pot       |
-| `config-version`                           | 1       | Used for config migration. Do not edit. |
+Уровни света бывают от `0` (света нет) до `15` (самый яркий). Мод исправляет значения вне этого диапазона при загрузке конфигурации. Изменения вступают в силу после перезапуска.
 
-Light levels range from `0` (no light) to `15` (brightest). The mod corrects
-values outside this range when it loads the config. Changes take effect after a
-restart.
-
-## Supported versions
+## Поддерживаемые версии
 
 - Fabric: 1.21.4 - 1.21.11, 26.1, 26.2+
 - NeoForge: 1.21.4 - 1.21.11, 26.1, 26.2+
 
-## Links
+## Ссылки
 
 - [GitHub](https://github.com/NikitaCartes/Glowing-Eyeblossom)
 - [Modrinth](https://modrinth.com/mod/glowing-eyeblossom)
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/glowing-eyeblossom)
 - [Discord](https://discord.gg/UY4nhvUzaK)
 
-## Changelog
+## Список изменений
 
-The changelog is on a separate page: [Changelog](Changelog).
+Список изменений находится на отдельной странице: [Список изменений](Changelog).
