@@ -1,5 +1,9 @@
 # Glowing Eyeblossom
 
+<!-- site-link -->
+This wiki is also on the [wiki site](https://nikitacartes.github.io/NikitaCartesWiki/Glowing-Eyeblossom/) with a Russian translation.
+<!-- /site-link -->
+
 Makes the Eyeblossom emit light. The brightness of each state is configurable.
 
 Works better when installed on both the server and the client.
