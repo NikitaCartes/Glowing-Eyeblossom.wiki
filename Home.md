@@ -6,7 +6,7 @@ This wiki is also on the [wiki site](https://nikitacartes.github.io/NikitaCartes
 
 Makes the Eyeblossom emit light. The brightness of each state is configurable.
 
-Works better when installed on both the server and the client.
+The mod works better when it is installed on both the server and the client.
 
 ## Default light levels
 
